@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Renegade Coffee Company: Google Ads Review</title>
+<style>
+*{box-sizing:border-box} html,body{margin:0;padding:0}
+/* Layout: dark navy hero, then one flowing light canvas of narrow content sections; numbers first, then findings, then the ordered plan. */
+:root {
+  --navy: #001f52;
+  --heading: #0a2540;
+  --text: #3b4563;
+  --muted: #6b7a99;
+  --subtle: #8b95ad;
+  --blue: #1B51A4;
+  --accent: #3B82F6;
+  --cyan: #06B6D4;
+  --surface: #ffffff;
+  --raised: #f8f9fc;
+  --cool: #f0f3fa;
+  --border: #e2e8f0;
+  --bar-brand: #1B51A4;
+  --bar-generic: #7ba3d4;
+  --bar-waste: #c3cddd;
+  --good: #2e7d32;
+  --good-bg: #e8f3ea;
+  --warn: #9a5a00;
+  --warn-bg: #fdf3e2;
+  --page-grad: linear-gradient(180deg, #ffffff 0%, #f8f9fc 30%, #f0f3fa 70%, #f8f9fc 100%);
+  --font-head: "Lato", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, system-ui, sans-serif;
+}
+
+body { background: var(--page-grad); background-color: var(--raised); color: var(--text); font-family: var(--font-body); font-size: 15px; line-height: 1.6; }
+.wrap { max-width: 960px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--font-head); text-wrap: balance; margin: 0; }
+p { margin: 0; }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; color: #fff;
+  background: linear-gradient(165deg, #020817 0%, #001131 35%, #001f52 65%, #0c2d6b 100%);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px)); padding-top: calc(env(safe-area-inset-top, 0px) + 3.5rem); padding-bottom: 3.5rem; }
+.hero .orb { position: absolute; border-radius: 50%; filter: blur(60px); pointer-events: none; }
+.hero .orb.a { width: 520px; height: 520px; right: -140px; top: -160px; background: radial-gradient(circle, rgba(59,130,246,0.22) 0%, transparent 70%); }
+.hero .orb.b { width: 420px; height: 420px; left: -160px; bottom: -220px; background: radial-gradient(circle, rgba(6,182,212,0.14) 0%, transparent 70%); }
+.hero .grid { position: absolute; inset: 0; opacity: 0.04; background-image: linear-gradient(rgba(255,255,255,0.4) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.4) 1px, transparent 1px); background-size: 60px 60px; }
+.hero .wrap { position: relative; display: grid; gap: 1.25rem; }
+.badge { display: inline-flex; align-items: center; gap: 0.5rem; width: fit-content; padding: 0.35rem 0.85rem; border-radius: 999px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.82); }
+.badge .dot { width: 6px; height: 6px; border-radius: 50%; background: #38bdf8; }
+.hero h1 { font-weight: 900; font-size: clamp(2rem, 5vw, 3.1rem); line-height: 1.08; letter-spacing: -0.02em; max-width: 16ch; }
+.hero h1 span { background: linear-gradient(135deg, #ffffff 0%, #94c4ff 50%, #38bdf8 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero .lede { max-width: 600px; font-size: 1.05rem; color: rgba(255,255,255,0.68); }
+.meta { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; font-size: 13px; color: #7ba3d4; }
+
+/* Stat strip, overlapping the hero edge */
+.stats { margin-top: -2rem; position: relative; }
+.stat-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--surface); border: 1px solid var(--border); border-radius: 16px; box-shadow: 0 12px 40px rgba(0,10,31,0.10); overflow: hidden; }
+.stat { padding: 1.25rem 1.4rem; display: grid; gap: 0.2rem; border-left: 1px solid var(--border); min-width: 0; }
+.stat:first-child { border-left: 0; }
+.stat .label { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--subtle); }
+.stat .value { font-family: var(--font-head); font-weight: 900; font-size: 1.9rem; color: var(--heading); font-variant-numeric: tabular-nums; line-height: 1.15; }
+.stat .note { font-size: 12.5px; color: var(--muted); }
+
+/* Sections */
+section.block { padding-block: 3.25rem 0.5rem; }
+section.block.tight { padding-block: 2.5rem 0.5rem; }
+.eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; }
+.block h2 { font-size: clamp(1.5rem, 3.2vw, 2rem); font-weight: 700; color: var(--heading); line-height: 1.2; margin-bottom: 0.75rem; }
+.intro { max-width: 680px; color: var(--muted); font-size: 1rem; margin-bottom: 1.5rem; }
+
+/* Split chart */
+.split { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; display: grid; gap: 1.4rem; }
+.bar-row { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 1rem; align-items: center; }
+.bar-row .name { font-weight: 600; color: var(--heading); font-size: 14px; }
+.bar-row .name small { display: block; font-weight: 400; color: var(--subtle); font-size: 12.5px; }
+.bar { display: flex; height: 38px; border-radius: 8px; overflow: hidden; background: var(--cool); }
+.seg { display: flex; align-items: center; padding: 0 0.6rem; font-size: 12.5px; font-weight: 600; white-space: nowrap; overflow: hidden; font-variant-numeric: tabular-nums; }
+.seg.brand { background: var(--bar-brand); color: #fff; }
+.seg.generic { background: var(--bar-generic); color: #fff; }
+.seg.waste { background: var(--bar-waste); color: var(--heading); }
+.legend { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; font-size: 13px; color: var(--muted); }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 0.4rem; vertical-align: -1px; }
+
+/* Store table */
+.table-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 620px; }
+th, td { text-align: right; padding: 0.85rem 1rem; border-bottom: 1px solid var(--border); font-variant-numeric: tabular-nums; }
+th:first-child, td:first-child { text-align: left; }
+thead th { font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--subtle); background: var(--raised); }
+tbody tr:last-child td { border-bottom: 0; }
+td .store { font-weight: 600; color: var(--heading); display: block; }
+td .addr { font-size: 12.5px; color: var(--subtle); }
+tfoot td { font-weight: 700; color: var(--heading); background: var(--raised); border-top: 1px solid var(--border); border-bottom: 0; }
+.pill { display: inline-block; padding: 0.15rem 0.55rem; border-radius: 999px; font-size: 12px; font-weight: 600; margin-left: 0.4rem; }
+.pill.good { background: var(--good-bg); color: var(--good); }
+.pill.warn { background: var(--warn-bg); color: var(--warn); }
+
+/* Extra value list */
+.extras { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.extra { padding: 1rem 1.2rem; border-radius: 12px; background: var(--cool); display: grid; gap: 0.15rem; min-width: 0; }
+.extra b { font-family: var(--font-head); font-weight: 900; font-size: 1.45rem; color: var(--heading); font-variant-numeric: tabular-nums; }
+.extra span { font-size: 13px; color: var(--muted); }
+
+/* Findings */
+.findings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.finding { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.4rem 1.5rem; display: grid; gap: 0.55rem; align-content: start; min-width: 0; }
+.finding .tag { font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; }
+.finding .tag.good { color: var(--good); }
+.finding .tag.warn { color: var(--warn); }
+.finding h3 { font-size: 1.15rem; font-weight: 700; color: var(--heading); line-height: 1.3; }
+.finding p { font-size: 14px; color: var(--muted); }
+.finding .fig { font-family: var(--font-head); font-weight: 800; font-size: 1.6rem; color: var(--navy); line-height: 1.1; }
+
+/* Plan */
+.plan { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.85rem; counter-reset: step; }
+.plan li { counter-increment: step; position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.15rem 1.3rem 1.15rem 4rem; display: grid; gap: 0.3rem; overflow: hidden; }
+.plan li::before { content: counter(step); position: absolute; left: 1.2rem; top: 1.1rem; width: 1.8rem; height: 1.8rem; border-radius: 50%; display: grid; place-items: center; font-family: var(--font-head); font-weight: 900; font-size: 0.95rem; color: #fff; background: linear-gradient(135deg, #1B51A4, #3B82F6 60%, #06B6D4); }
+.plan h3 { font-size: 1.05rem; font-weight: 700; color: var(--heading); }
+.plan p { font-size: 14px; color: var(--muted); }
+.plan .why { font-size: 13px; color: var(--blue); font-weight: 600; }
+
+/* Questions + notes */
+.qa { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; position: relative; overflow: hidden; }
+.qa::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: linear-gradient(90deg, #1B51A4, #3B82F6, #06B6D4); }
+.qa ul { margin: 0.25rem 0 0; padding-left: 1.2rem; display: grid; gap: 0.5rem; color: var(--text); font-size: 14.5px; }
+.fine { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border); font-size: 12.5px; color: var(--subtle); display: grid; gap: 0.5rem; max-width: 760px; }
+footer { padding-block: 2.5rem 3rem; font-size: 13px; color: var(--subtle); }
+footer .brand { font-family: var(--font-head); font-weight: 900; letter-spacing: 0.08em; color: var(--heading); }
+
+@media (max-width: 780px) {
+  .stat-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat:nth-child(3) { border-left: 0; }
+  .stat:nth-child(n+3) { border-top: 1px solid var(--border); }
+  .findings, .extras { grid-template-columns: 1fr; }
+  .bar-row { grid-template-columns: 1fr; gap: 0.4rem; }
+}
+@media (max-width: 420px) {
+  .stat .value { font-size: 1.55rem; }
+  .plan li { padding-left: 3.4rem; }
+  .plan li::before { left: 0.9rem; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="orb a"></div><div class="orb b"></div><div class="grid"></div>
+  <div class="wrap">
+    <span class="badge"><span class="dot"></span>Google Ads review · Renegade Coffee Company</span>
+    <h1>Your name is doing the <span>heavy lifting</span></h1>
+    <p class="lede">A look at the first month of Google Search ads across your Mesa, Phoenix and Scottsdale stores: what is bringing in online orders, where budget is slipping, and the changes we recommend next.</p>
+    <div class="meta"><span>Oct 29 – Nov 27, 2026</span><span>3 stores · 3 Search campaigns</span><span>Prepared by Chowly</span></div>
+  </div>
+</header>
+
+<div class="wrap stats">
+  <div class="stat-row">
+    <div class="stat"><span class="label">Ad spend</span><span class="value">$465</span><span class="note">About $15 a day across 3 stores</span></div>
+    <div class="stat"><span class="label">Online orders</span><span class="value">37</span><span class="note">Traced back to an ad click</span></div>
+    <div class="stat"><span class="label">Order revenue</span><span class="value">$693</span><span class="note">Average order $18.74</span></div>
+    <div class="stat"><span class="label">Return on spend</span><span class="value">1.49x</span><span class="note">$1.49 in orders per $1 of ads</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="block">
+    <p class="eyebrow">Where the results come from</p>
+    <h2>People searching for Renegade by name place almost every order</h2>
+    <p class="intro">We split the month's spend by the kind of search that triggered the ad. Searches like "renegade coffee" or "renegade coffee mesa" convert about 11 times better than general searches like "coffee near me".</p>
+    <div class="split">
+      <div class="bar-row">
+        <div class="name">Ad spend<small>$465 total</small></div>
+        <div class="bar" role="img" aria-label="Spend: brand searches 62 percent, general searches 30 percent, display and partner sites 8 percent">
+          <div class="seg brand" style="width:62.2%">Brand 62%</div>
+          <div class="seg generic" style="width:29.8%">General 30%</div>
+          <div class="seg waste" style="width:8%">8%</div>
+        </div>
+      </div>
+      <div class="bar-row">
+        <div class="name">Orders &amp; calls<small>38 total</small></div>
+        <div class="bar" role="img" aria-label="Orders and calls: brand searches 92 percent, general searches 8 percent, display and partner sites 0 percent">
+          <div class="seg brand" style="width:92.1%">Brand 92%</div>
+          <div class="seg generic" style="width:7.9%">8%</div>
+        </div>
+      </div>
+      <div class="legend">
+        <span><i style="background:var(--bar-brand)"></i>Brand searches · $8 per order</span>
+        <span><i style="background:var(--bar-generic)"></i>General coffee searches · $46 per order</span>
+        <span><i style="background:var(--bar-waste)"></i>Display and partner sites · no orders</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <p class="eyebrow">By store</p>
+    <h2>Scottsdale returns the most on the least budget</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Store</th><th>Daily budget</th><th>Spend</th><th>Orders</th><th>Revenue</th><th>Return</th><th>Cost per order</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="store">Mesa</span></td><td>$5</td><td>$152.55</td><td>16</td><td>$249.08</td><td>1.63x</td><td>$9.53</td></tr>
+          <tr><td><span class="store">Phoenix</span></td><td>$7</td><td>$220.35</td><td>10</td><td>$224.89</td><td>1.02x<span class="pill warn">Lowest</span></td><td>$22.03</td></tr>
+          <tr><td><span class="store">Scottsdale</span></td><td>$3</td><td>$92.55</td><td>11</td><td>$219.27</td><td>2.37x<span class="pill good">Best</span></td><td>$8.41</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td>All stores</td><td>$15</td><td>$465.45</td><td>37</td><td>$693.24</td><td>1.49x</td><td>$12.58</td></tr>
+        </tfoot>
+      </table>
+    </div>
+    <div class="extras">
+      <div class="extra"><b>425</b><span>Requests for directions to a store from people who saw your ads</span></div>
+      <div class="extra"><b>252</b><span>Store visits Google estimates came from your ads</span></div>
+      <div class="extra"><b>6</b><span>Taps to call a store from the ads</span></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <p class="eyebrow">What we found</p>
+    <h2>Four things shaping your results</h2>
+    <div class="findings">
+      <article class="finding">
+        <span class="tag warn">Missed orders</span>
+        <p class="fig">~1 in 4</p>
+        <h3>Brand searches with no ad shown</h3>
+        <p>Your ad appeared on 52% to 65% of searches for Renegade, depending on the store. Most of the gap comes from the daily budget running out, because general searches like "coffee near me" share the same budget and use it up first.</p>
+      </article>
+      <article class="finding">
+        <span class="tag warn">Spend with no orders</span>
+        <p class="fig">$37</p>
+        <h3>Ads on websites and partner sites</h3>
+        <p>The campaigns are also set to show on other websites and search partner sites. That brought 101 clicks this month and no orders. $33 of it was at the Phoenix store.</p>
+      </article>
+      <article class="finding">
+        <span class="tag warn">Room to improve</span>
+        <p class="fig">3 / 10</p>
+        <h3>Google's rating for the "coffee near me" ads</h3>
+        <p>Google scores how well each ad matches the search. The general coffee searches score low at every store, so the ads lose a lot of those auctions to other coffee shops. Each store runs one ad today, and two of the three are rated Poor.</p>
+      </article>
+      <article class="finding">
+        <span class="tag good">Easy fix</span>
+        <p class="fig">3 stores</p>
+        <h3>Stores showing ads for each other's cities</h3>
+        <p>The store campaigns overlap. The Mesa and Phoenix ads both showed for "renegade coffee scottsdale", for example, which sends that customer to the wrong store's ordering page.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block">
+    <p class="eyebrow">Recommended next steps</p>
+    <h2>Five changes, in the order we suggest making them</h2>
+    <p class="intro">None of these raise your total spend unless you choose to. Each one would be made with your OK.</p>
+    <ol class="plan">
+      <li>
+        <h3>Turn off ads on other websites and partner sites</h3>
+        <p>Keep the ads on Google Search only, where every order this month came from.</p>
+        <span class="why">Frees up about $37 a month</span>
+      </li>
+      <li>
+        <h3>Give brand searches their own budget at each store</h3>
+        <p>Separate "Renegade" searches from general coffee searches so the cheapest, best-converting customers always see an ad first.</p>
+        <span class="why">Targets the ~1 in 4 brand searches currently missed</span>
+      </li>
+      <li>
+        <h3>Shift budget toward Scottsdale</h3>
+        <p>Scottsdale has the lowest cost per order, but its small budget limit costs it about 44% of the times its ad could have shown. Moving a few dollars a day from Phoenix to Scottsdale keeps total spend the same.</p>
+        <span class="why">Puts more budget where it returns $2.37 per $1</span>
+      </li>
+      <li>
+        <h3>Keep each store's ads to its own city</h3>
+        <p>Block each store's ads from showing on searches that name another Renegade location.</p>
+        <span class="why">Customers land on the right store's ordering page</span>
+      </li>
+      <li>
+        <h3>Refresh the ad copy for general coffee searches</h3>
+        <p>Add more headlines and details such as all-day breakfast and no-added-sugar smoothies, so the ads compete better for "coffee near me" style searches.</p>
+        <span class="why">Aims to raise the 3 / 10 rating and win more of those searches</span>
+      </li>
+    </ol>
+  </section>
+
+  <section class="block tight">
+    <div class="qa">
+      <p class="eyebrow">A few questions for you</p>
+      <ul>
+        <li>Do walk-in visits from general searches like "coffee near me" matter to you, even when they don't turn into an online order?</li>
+        <li>Which months are busiest and slowest for you, so budget can follow demand?</li>
+        <li>Are you comfortable moving budget between stores, or should each store keep its own amount?</li>
+      </ul>
+    </div>
+    <div class="fine">
+      <p>About these numbers: orders and revenue count online orders that Google could trace back to an ad click. Some customers who click an ad order later or in person, so the true return is likely higher than shown.</p>
+      <p>Store visits and direction requests are reported by Google. Store visits are Google's estimate, and neither is included in the return figures above.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap"><span class="brand">CHOWLY</span> · Google Search Ads for Renegade Coffee Company · Data from Google Ads, Oct 29 – Nov 27, 2026</div>
+</footer>
+</body>
+</html>
