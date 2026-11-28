@@ -118,6 +118,11 @@ tfoot td { font-weight: 700; color: var(--heading); background: var(--raised); b
 .plan li { counter-increment: step; position: relative; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.15rem 1.3rem 1.15rem 4rem; display: grid; gap: 0.3rem; overflow: hidden; }
 .plan li::before { content: counter(step); position: absolute; left: 1.2rem; top: 1.1rem; width: 1.8rem; height: 1.8rem; border-radius: 50%; display: grid; place-items: center; font-family: var(--font-head); font-weight: 900; font-size: 0.95rem; color: #fff; background: linear-gradient(135deg, #1B51A4, #3B82F6 60%, #06B6D4); }
 .plan h3 { font-size: 1.05rem; font-weight: 700; color: var(--heading); }
+.state { justify-self: start; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 0.15rem 0.6rem; border-radius: 999px; }
+.state.done { background: var(--good-bg); color: var(--good); }
+.state.next { background: var(--warn-bg); color: var(--warn); }
+.budget-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; margin-bottom: 1rem; }
+table.budget { min-width: 480px; }
 .plan p { font-size: 14px; color: var(--muted); }
 .plan .why { font-size: 13px; color: var(--blue); font-weight: 600; }
 
@@ -150,8 +155,8 @@ footer .brand { font-family: var(--font-head); font-weight: 900; letter-spacing:
   <div class="wrap">
     <span class="badge"><span class="dot"></span>Google Ads review · Renegade Coffee Company</span>
     <h1>Your name is doing the <span>heavy lifting</span></h1>
-    <p class="lede">A look at the first month of Google Search ads across your Mesa, Phoenix and Scottsdale stores: what is bringing in online orders, where budget is slipping, and the changes we recommend next.</p>
-    <div class="meta"><span>Oct 29 – Nov 27, 2026</span><span>3 stores · 3 Search campaigns</span><span>Prepared by Chowly</span></div>
+    <p class="lede">A look at the first month of Google Search ads across your Mesa, Phoenix and Scottsdale stores: what is bringing in online orders, where budget was slipping, and what we changed on November 28 to fix it.</p>
+    <div class="meta"><span>Data: Oct 29 – Nov 27, 2026</span><span>Changes made Nov 28, 2026</span><span>Prepared by Chowly</span></div>
   </div>
 </header>
 
@@ -251,34 +256,50 @@ footer .brand { font-family: var(--font-head); font-weight: 900; letter-spacing:
   </section>
 
   <section class="block">
-    <p class="eyebrow">Recommended next steps</p>
-    <h2>Five changes, in the order we suggest making them</h2>
-    <p class="intro">None of these raise your total spend unless you choose to. Each one would be made with your OK.</p>
+    <p class="eyebrow">What we changed</p>
+    <h2>Changes made on November 28</h2>
+    <p class="intro">Your total ad budget stays at $15 a day across the three stores. Here is what changed at each store and why. Results from changes like these usually take two to four weeks to show clearly.</p>
+    <div class="budget-wrap">
+      <table class="budget">
+        <thead><tr><th>Store</th><th>Before</th><th>Brand searches</th><th>General searches</th><th>After</th></tr></thead>
+        <tbody>
+          <tr><td>Mesa</td><td>$5 a day</td><td>$3</td><td>$2</td><td>$5 a day</td></tr>
+          <tr><td>Phoenix</td><td>$7 a day</td><td>$3</td><td>$2</td><td>$5 a day</td></tr>
+          <tr><td>Scottsdale</td><td>$3 a day</td><td>$3</td><td>$2</td><td>$5 a day</td></tr>
+        </tbody>
+        <tfoot><tr><td>Total</td><td>$15 a day</td><td>$9</td><td>$6</td><td>$15 a day</td></tr></tfoot>
+      </table>
+    </div>
     <ol class="plan">
       <li>
-        <h3>Turn off ads on other websites and partner sites</h3>
-        <p>Keep the ads on Google Search only, where every order this month came from.</p>
-        <span class="why">Frees up about $37 a month</span>
+        <span class="state done">Done</span>
+        <h3>Turned off ads on other websites and partner sites</h3>
+        <p>Your ads now show on Google Search only, where every order this month came from.</p>
+        <span class="why">Why: $37 a month was going to those sites with no orders</span>
       </li>
       <li>
-        <h3>Give brand searches their own budget at each store</h3>
-        <p>Separate "Renegade" searches from general coffee searches so the cheapest, best-converting customers always see an ad first.</p>
-        <span class="why">Targets the ~1 in 4 brand searches currently missed</span>
+        <span class="state done">Done</span>
+        <h3>Gave brand searches their own budget at each store</h3>
+        <p>Each store now has a separate campaign for searches like "renegade coffee", so those customers are not competing with "coffee near me" searches for the same daily budget. Google is reviewing the new ads, which is standard for any new ad. They start showing once approved.</p>
+        <span class="why">Why: about 1 in 4 brand searches were getting no ad, and brand searches cost about $8 per order</span>
       </li>
       <li>
-        <h3>Shift budget toward Scottsdale</h3>
-        <p>Scottsdale has the lowest cost per order, but its small budget limit costs it about 44% of the times its ad could have shown. Moving a few dollars a day from Phoenix to Scottsdale keeps total spend the same.</p>
-        <span class="why">Puts more budget where it returns $2.37 per $1</span>
+        <span class="state done">Done</span>
+        <h3>Evened out the budget across stores</h3>
+        <p>Every store now runs at $5 a day. Phoenix moved from $7 to $5 and Scottsdale from $3 to $5.</p>
+        <span class="why">Why: Scottsdale had the lowest cost per order but was running out of budget, and Phoenix had the highest cost per order</span>
       </li>
       <li>
-        <h3>Keep each store's ads to its own city</h3>
-        <p>Block each store's ads from showing on searches that name another Renegade location.</p>
-        <span class="why">Customers land on the right store's ordering page</span>
+        <span class="state done">Done</span>
+        <h3>Kept each store's ads to its own city</h3>
+        <p>A store's ads no longer show on searches that name another Renegade city.</p>
+        <span class="why">Why: customers land on the right store's ordering page</span>
       </li>
       <li>
-        <h3>Refresh the ad copy for general coffee searches</h3>
-        <p>Add more headlines and details such as all-day breakfast and no-added-sugar smoothies, so the ads compete better for "coffee near me" style searches.</p>
-        <span class="why">Aims to raise the 3 / 10 rating and win more of those searches</span>
+        <span class="state next">In progress</span>
+        <h3>Refreshing the ad copy for general coffee searches</h3>
+        <p>New headlines and descriptions feature all-day breakfast and no-added-sugar smoothies, so the ads compete better for "coffee near me" style searches.</p>
+        <span class="why">Why: Google rated these ads 3 out of 10 for how well they match those searches</span>
       </li>
     </ol>
   </section>
@@ -289,7 +310,7 @@ footer .brand { font-family: var(--font-head); font-weight: 900; letter-spacing:
       <ul>
         <li>Do walk-in visits from general searches like "coffee near me" matter to you, even when they don't turn into an online order?</li>
         <li>Which months are busiest and slowest for you, so budget can follow demand?</li>
-        <li>Are you comfortable moving budget between stores, or should each store keep its own amount?</li>
+        <li>Would you rather each store go back to its original budget? It is a quick change if so.</li>
       </ul>
     </div>
     <div class="fine">
